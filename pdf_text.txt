@@ -1,0 +1,100 @@
+--- Page 1 ---
+I n d u s t r i a l  T r a i n i n g  K i t
+B a t c h :   2 0 2 6  |  P o w e r e d  b y  D e c o d e L a b s
+A r t i f i c i a l  I n t e l l i g e n c e
+Project 1
+--- Page 2 ---
+W E L C O M E  T O  T H E  T E A M !  🚀
+St ep in t o the r ole of an Artificial In t ellig ence Engineer
+a t DecodeLabs . P r oject 1 is y our f ounda tion phase: The
+Rule-Based AI Cha tbot . This tr ack isn ' t about " deep
+learning " just y et —it 's about Con tr ol Flo w and Lo gic.
+Bef or e y ou build s yst ems tha t learn on their o wn, y ou
+must mast er the art of t eaching a machine thr ough
+e xplicit if - else instructions . By completing this
+milest one , y ou ar e pr o ving y ou can cr ea t e a con tinuous
+digital loop tha t simula t es basic human in t er action
+thr ough pur e pr o gr amma tic decision-making. Let ’ s
+design the fundamen tal ar chit ectur e of y our first
+in t ellig en t in t erf ace with absolut e clarity .
+--- Page 3 ---
+Q u a l i f i c a t i o n  C r i t e r i a
+G U I D E L I N E S :
+E A R N  Y O U R  B A D G E  🛡
+R e q u i r e m e n t :  C o m p l e t e  p r o j e c t  1  t o  u n l o c k
+o t h e r  p r o j e c t s  f o r  n e x t  w e e k .
+S t a n d a r d :  A l l  p r o j e c t s  m u s t  b e  v e r i f i e d  f o r
+q u a l i t y .
+M a n d a t o r y :  P r o j e c t  1  i s  t h e  e s s e n t i a l  s t a r t  f o r
+e v e r y  i n t e r n .
+--- Page 4 ---
+Goal:
+Create a simple rule-based
+chatbot that responds to
+predefined user inputs.
+Key Requirements:
+• Handle greetings and exit
+commands
+• Use if-else logic for
+responses
+• Run in a continuous loop
+Key Skills:
+Control flow, decision-
+making logic, basic AI
+concepts
+Project 1:
+Rule-Based AI Chatbot 🤖
+ 
+
+--- Page 5 ---
+
+--- Page 6 ---
+
+--- Page 7 ---
+
+--- Page 8 ---
+
+--- Page 9 ---
+
+--- Page 10 ---
+
+--- Page 11 ---
+
+--- Page 12 ---
+
+--- Page 13 ---
+
+--- Page 14 ---
+
+--- Page 15 ---
+
+--- Page 16 ---
+
+--- Page 17 ---
+
+--- Page 18 ---
+
+--- Page 19 ---
+
+--- Page 20 ---
+C O N C L U S I O N
+C O N C L U S I O N
+T h e  a b s o l u t e  b e s t  w a y  t o  m a s t e r  A r t i f i c i a l  I n t e l l i g e n c e  i s
+t h r o u g h  h a n d s - o n  p r a c t i c e ,  n o t  j u s t  t h e o r y .  D o n ' t  j u s t  a i m
+t o  c o m p l e t e  t h e s e  p r o j e c t s ;  t a k e  t h e m  o n e  b y  o n e ,
+e x p e r i m e n t  w i t h  u n i q u e  s o l u t i o n s — l i k e  e x p a n d i n g  t h e
+b o t ' s  v o c a b u l a r y ,  a d d i n g  n e s t e d  c o n d i t i o n s  f o r  s m a r t e r
+r e s p o n s e s ,  o r  g i v i n g  i t  a  u n i q u e  p e r s o n a l i t y — a n d  t r e a t
+e v e r y  u n e x p e c t e d  o u t p u t  a s  a  l e a r n i n g  o p p o r t u n i t y .  A s
+y o u  b u i l d  t h e s e  m i l e s t o n e s  a t  D e c o d e L a b s ,  y o u  a r e
+c r e a t i n g  a  r e a l - w o r l d  p o r t f o l i o  t h a t  s h o w c a s e s  y o u r
+g r a s p  o f  f o u n d a t i o n a l  A I  c o n c e p t s  t o  f u t u r e  e m p l o y e r s .
+Y o u r  j o u r n e y  t o  b e c o m i n g  a  p r o f e s s i o n a l  A I  e n g i n e e r
+b e g i n s  r i g h t  h e r e ,  r i g h t  n o w ,  w i t h  t h e  v e r y  f i r s t  r u l e  y o u
+d e f i n e  t o d a y .
+--- Page 21 ---
+T H A N K  Y O U  
+📞   + 9 1  8 9 3 3 0  0 6 4 0 8
+✉  d e c o d e l a b s . t e c h @ g m a i l . c o m
+🌎  w w w . d e c o d e l a b s . t e c h
+📍  G R E A T E R  L U C K N O W ,  I N D I A  
